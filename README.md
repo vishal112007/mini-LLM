@@ -32,10 +32,13 @@ Generated text from the input "hello":
 hello friends how are you <END> the tea is very hot <END>
 ```
 
+
 ## How to run
 ```
 pip install torch
 python demo.py
+python demo.py             # version 1: no attention
+python demo_attention.py   # version 2: with simple attention
 ```
 
 ## Limitations (honest note)
