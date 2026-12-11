@@ -4,6 +4,7 @@ A tiny language model that learns from a small text and writes new words one at 
 
 ## What it does
 Give it one word ("hello"). It guesses the next word, adds it, and repeats until it reaches the end tag.
+
 ##architecture diagram of your mini LLM
 <img width="1266" height="898" alt="image" src="https://github.com/user-attachments/assets/8f992855-b24b-4446-bd36-86d7734f514b" />
 
